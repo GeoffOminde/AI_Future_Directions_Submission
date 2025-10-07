@@ -1,0 +1,8 @@
+Shi, W., et al., Edge Computing: Vision and Challenges, IEEE IoT Journal, 2016
+Biamonte, J., et al., Quantum Machine Learning, Nature, 2017
+Topol, E., Deep Medicine: How AI Can Make Healthcare Human Again, 2019
+Zanella, A., et al., Internet of Things for Smart Cities, IEEE IoT Journal, 2014
+Obermeyer, Z., et al., Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations, Science, 2019
+Kamilaris, A., et al., Deep Learning in Agriculture, Computers and Electronics in Agriculture, 2018
+TensorFlow Lite Guide: https://www.tensorflow.org/lite/guide
+IBM Qiskit Tutorials: https://qiskit.org/learn
